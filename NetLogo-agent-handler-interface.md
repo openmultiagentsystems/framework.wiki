@@ -1,6 +1,6 @@
 This file is a small interface that is used to do I/O between a NetLogo model and the framework itself. It is placed within the folder /multiagent-models/netlogo/agent_handler.py and the has the following functions:
 
-```
+```python
 def request_to_register(model, min, max):
     """
         Sends a message to the register to create
