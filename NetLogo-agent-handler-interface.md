@@ -32,3 +32,14 @@ def request_to_register(model, min, max):
 
     return True
 ```
+
+Can be instantiated in your model via *setup-agent-handler* 
+
+```netlogo
+to setup-agent-handler
+  py:setup py:python3
+  py:run "import sys"
+  py:run "sys.path.append('/multiagent_models/netlogo')"
+  py:run "from agent_handler import request_to_register"
+end
+```
